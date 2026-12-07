@@ -1,6 +1,7 @@
 ---
 import { PROFILE, PROFILE_EN, type Profile } from "../data/profile";
 import type { GithubStats } from "../data/github";
+import { l2mCard } from "../data/l2m";
 
 const { stats } = Astro.props as { stats: GithubStats | null };
 const maxL = stats ? Math.max(1, ...stats.topLanguages.map((l) => l.count)) : 1;
@@ -146,6 +147,8 @@ const MAIN_SOCIALS = ["GitHub", "LinkedIn", "YouTube", "GitLab"];
             <span class="gui-hl-lbl">{L.stats.certs}</span>
           </div>
         </div>
+
+        <div class="gui-l2m" data-reveal set:html={l2mCard(lang)} />
 
         <section class="gui-section" id={id("about")}>
           <h2 class="gui-h2" data-reveal><span class="gui-h2-idx">01</span>{L.about}</h2>

@@ -74,6 +74,7 @@
 
 <script>
   import { PROFILE, PROFILE_EN } from "../data/profile";
+  import { l2mCard } from "../data/l2m";
   import { startArcade, unlockedStage, STAGE_COUNT, STAGE_INFO } from "../scripts/arcade";
 
   
@@ -228,7 +229,7 @@
       desc: {
         whoami: "Quién soy en una línea", about: "Sobre mí · mi historia",
         skills: "Stack y tecnologías", experience: "Trayectoria profesional",
-        education: "Formación académica", projects: "Proyectos destacados",
+        education: "Formación académica", projects: "Proyectos destacados", l2m: "Legacy2Modern · migrador de código legado",
         certs: "Certificaciones", contact: "Cómo contactarme", social: "Mis redes",
         resume: "Descargar / ver CV", blog: "Blog · notas y artículos", timeline: "Línea de tiempo interactiva",
         goals: "Hacia dónde voy", now: "En qué ando ahora",
@@ -283,7 +284,7 @@
       desc: {
         whoami: "Who I am in one line", about: "About me · my story",
         skills: "Stack & technologies", experience: "Professional path",
-        education: "Academic background", projects: "Featured projects",
+        education: "Academic background", projects: "Featured projects", l2m: "Legacy2Modern · legacy code migrator",
         certs: "Certifications", contact: "How to reach me", social: "My networks",
         resume: "Download / view CV", blog: "Blog · notes & articles", timeline: "Interactive timeline",
         goals: "Where I'm going", now: "What I'm up to now",
@@ -404,7 +405,7 @@
         const cats = t().cats as Record<string, string>;
         const groups: [string, string[]][] = [
           [cats.about, ["whoami", "about", "now"]],
-          [cats.work, ["skills", "experience", "education", "projects", "certs", "recommendations", "stats"]],
+          [cats.work, ["skills", "experience", "education", "projects", "l2m", "certs", "recommendations", "stats"]],
           [cats.connect, ["contact", "social", "resume", "blog", "timeline"]],
           [cats.terminal, ["theme", "lang", "sound", "clear"]],
         ];
@@ -601,6 +602,11 @@
           `</div>`
         );
       },
+    },
+
+    l2m: {
+      desc: "Legacy2Modern",
+      run: () => { printHTML(l2mCard(lang)); },
     },
 
     certs: {
@@ -1115,6 +1121,7 @@
     "experiencia": "experience",
     "educacion": "education",
     "proyectos": "projects",
+    "legacy2modern": "l2m",
     "contacto": "contact",
     "cv": "resume",
     "objetivos": "goals",
@@ -1889,6 +1896,7 @@
     await bootSleep(150);
     await typeLine(`${P.name} — ${P.title}`, "bright", 10);
     printHTML(`<div class="quote">"${P.tagline}"</div>`);
+    printHTML(l2mCard(lang));
     await typeLine(t().welcome, "accent", 8);
     printWelcomeChooser();
     print("");

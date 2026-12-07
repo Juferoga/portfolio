@@ -9,6 +9,7 @@
 /* Estilos por vista: la terminal y la versión visual (GUI) */
 @import "./terminal.css";
 @import "./gui.css";
+@import "./l2m.css";
 
 :root {
 

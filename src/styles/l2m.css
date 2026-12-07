@@ -1,0 +1,108 @@
+/* ── Tarjeta Legacy2Modern ────────────────────────────────────────────
+   Toma el lenguaje "Monolito" de L2M: blanco y negro, esquinas rectas,
+   etiquetas mono en mayúsculas, borde negro de 2 px y sombra plana desplazada.
+   No usa las variables de tema: se ve igual en azul, verde o ámbar, como un
+   bloque ajeno pegado sobre la terminal. */
+
+.l2m {
+  --l2m-ink: #0e0e0e;
+  --l2m-paper: #f5f5f2;
+  --l2m-muted: #5b636b;
+  --l2m-rule: #d9dde0;
+  --l2m-code: #14171a;
+  --l2m-accent: #8db4d9;
+
+  max-width: 620px;
+  margin: 14px 8px 18px 0;
+  padding: 18px 20px 20px;
+  background: var(--l2m-paper);
+  color: var(--l2m-ink);
+  border: 2px solid var(--l2m-ink);
+  border-radius: 2px;
+  box-shadow: 8px 8px 0 var(--l2m-code), 8px 8px 0 1px var(--l2m-accent);
+  font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  text-shadow: none;
+}
+.l2m p { margin: 0; }
+
+.l2m-eyebrow {
+  font: 500 12px/1.4 var(--mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--l2m-muted);
+}
+
+.l2m-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px !important;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+.l2m-mark {
+  width: 26px;
+  height: 26px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.l2m-desc { margin-top: 10px !important; font-size: 15px; line-height: 1.5; }
+.l2m-infra { margin-top: 6px !important; font-size: 13.5px; line-height: 1.5; color: var(--l2m-muted); }
+
+.l2m-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.l2m-stack li {
+  font: 500 11.5px/1.4 var(--mono);
+  padding: 2px 8px;
+  border: 1px solid var(--l2m-ink);
+  border-radius: 2px;
+  background: #fff;
+}
+
+.l2m-links {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  border-top: 1px solid var(--l2m-rule);
+  padding-top: 14px;
+  gap: 8px;
+}
+.l2m .l2m-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 32px;
+  padding: 4px 12px;
+  font: 500 13px/1 var(--mono);
+  color: var(--l2m-ink);
+  background: #fff;
+  border: 1px solid var(--l2m-ink);
+  border-radius: 2px;
+  text-decoration: none;
+  text-shadow: none;
+}
+.l2m .l2m-link:hover { background: var(--l2m-ink); color: #fff; }
+.l2m .l2m-primary { background: var(--l2m-ink); color: #fff; }
+.l2m .l2m-primary:hover { background: var(--l2m-code); color: var(--l2m-accent); }
+.l2m .l2m-link:focus-visible { outline: 2px solid var(--l2m-accent); outline-offset: 2px; }
+
+/* En la versión visual va como bloque propio bajo las cifras destacadas */
+.gui-l2m { margin-top: 40px; }
+.gui-l2m .l2m { margin: 0 8px 0 0; max-width: none; }
+
+@media (max-width: 560px) {
+  .l2m { padding: 16px; box-shadow: 6px 6px 0 var(--l2m-code), 6px 6px 0 1px var(--l2m-accent); }
+  .l2m-brand { font-size: 21px; }
+}

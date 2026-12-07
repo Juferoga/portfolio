@@ -183,6 +183,12 @@ export const PROFILE: Profile = {
 
   projects: [
     {
+      name: "Legacy2Modern (L2M)",
+      tech: "Java · Quarkus · Rust · Angular · GCP",
+      desc: "Kata técnica: migrador de código legado (COBOL → lenguajes modernos) con trazabilidad por línea. Desplegado en GCP con imágenes firmadas (cosign/SLSA), CD y observabilidad en Grafana.",
+      url: "https://github.com/Juferoga/l2m",
+    },
+    {
       name: "se-tesis — Criptosistema Esteganográfico de Audio",
       tech: "Python · Caos · Redes Neuronales",
       desc: "Tesis de Ing. de Sistemas: oculta y cifra información en audio usando atractores caóticos, con compresión de texto vía redes neuronales.",
@@ -440,6 +446,12 @@ export const PROFILE_EN: Profile = {
   ],
 
   projects: [
+    {
+      name: "Legacy2Modern (L2M)",
+      tech: "Java · Quarkus · Rust · Angular · GCP",
+      desc: "Technical kata: legacy code migrator (COBOL → modern languages) with per-line traceability. Deployed on GCP with signed images (cosign/SLSA), CD and Grafana observability.",
+      url: "https://github.com/Juferoga/l2m",
+    },
     {
       name: "se-tesis — Audio Steganographic Cryptosystem",
       tech: "Python · Chaos · Neural Networks",
