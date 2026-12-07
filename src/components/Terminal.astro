@@ -727,7 +727,7 @@
         // solo se tocan las clases de tema: body también lleva gui-active
         document.body.classList.remove(...themes.filter(Boolean));
         if (themes[idx]) document.body.classList.add(themes[idx]);
-        try { localStorage.setItem("theme", themes[idx]); } catch {}
+        try { localStorage.setItem("tema-v2", themes[idx]); } catch {}
         print(`tema → ${names[idx]}`, "accent");
       },
     },
@@ -1351,7 +1351,7 @@
   
   themeBtn.addEventListener("click", () => COMMANDS.theme.run([]));
   try {
-    const saved = localStorage.getItem("theme");
+    const saved = localStorage.getItem("tema-v2");
     if (saved === "theme-amber" || saved === "theme-green") document.body.classList.add(saved);
   } catch {}
 
