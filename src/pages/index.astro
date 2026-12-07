@@ -110,7 +110,7 @@ const jsonLd = {
     <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
     <!--
-      Decisión de arquitectura: en móvil la terminal confunde a mucha gente, así que
+      Decisión de arquitectura: la terminal confunde a mucha gente, así que
       la puerta de entrada es la versión visual (blog, consola y todo sigue accesible
       desde ahí). Detectamos temprano y marcamos <html> antes del primer paint para
       no mostrar un flash de la terminal; el JS de la terminal luego toma el control.
@@ -118,11 +118,10 @@ const jsonLd = {
     <script is:inline>
       (function () {
         try {
-          var coarse = window.matchMedia("(hover: none) and (pointer: coarse)").matches;
-          var narrow = window.matchMedia("(max-width: 760px)").matches;
-          // ?view=visual (o #visual): enlace directo a la versión visual, útil para reclutadores
-          var asked = /[?&]view=visual\b/.test(location.search) || location.hash === "#visual";
-          if (coarse || narrow || asked) document.documentElement.classList.add("prefer-gui");
+          // La versión visual es la entrada por defecto (quien revisa no suele ser técnico).
+          // ?view=terminal (o #terminal) abre directo la terminal.
+          var terminal = /[?&]view=terminal\b/.test(location.search) || location.hash === "#terminal";
+          if (!terminal) document.documentElement.classList.add("prefer-gui");
         } catch (e) {}
       })();
     </script>

@@ -1516,10 +1516,11 @@
     guiEl.toggleAttribute("hidden", !on);
     guiBtn.textContent = on ? "⌨ terminal" : "🖥 visual";
     guiBtn.title = on ? "Volver a la terminal" : "Cambiar a versión visual";
-    // ?view=visual en la URL: el enlace se puede compartir y sobrevive a recargas
+    // ?view=terminal en la URL: el enlace se puede compartir y sobrevive a recargas
+    // (la visual es la vista por defecto, no necesita parámetro)
     try {
       const url = new URL(location.href);
-      if (on) url.searchParams.set("view", "visual"); else url.searchParams.delete("view");
+      if (on) url.searchParams.delete("view"); else url.searchParams.set("view", "terminal");
       history.replaceState(history.state, "", url);
     } catch {}
     if (on) { track("gui-visual"); window.scrollTo(0, 0); }
@@ -1911,7 +1912,7 @@
     scrollDown();
   }
 
-  // En móvil abrimos la versión visual directamente (ver .prefer-gui en index.astro):
+  // Abrimos la versión visual directamente (ver .prefer-gui en index.astro):
   // la terminal confunde a muchos, pero sigue a un toque y todo (blog, consola…) queda
   // accesible desde la vista visual. Arrancamos la terminal instantánea y en segundo
   // plano para que esté lista cuando el usuario pulse "Versión terminal".
