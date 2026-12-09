@@ -1,0 +1,557 @@
+body:is(.theme-l2m, .l2m-preview) {
+  --bg: #f5f5f2;
+  --bg-deep: #ffffff;
+  --fg: #0e0e0e;
+  --fg-dim: #5b636b;
+  --fg-bright: #0e0e0e;
+  --accent: #0e0e0e;
+  --warn: #8a5a00;
+  --error: #b3261e;
+  --link: #0b4a8f;
+  --glow: transparent;
+  --shadow: transparent;
+  --select: rgba(141, 180, 217, 0.55);
+  --text: #0e0e0e;
+  --text-dim: #5b636b;
+  --surface: #ffffff;
+  --surface-hi: #ecece8;
+  --border: #0e0e0e;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --l2m-blue: #8db4d9;
+  --l2m-code: #14171a;
+  background: #f5f5f2;
+  color: #0e0e0e;
+}
+
+html:has(body:is(.theme-l2m, .l2m-preview)) {
+  background: #f5f5f2;
+  color-scheme: light;
+}
+
+:is(.theme-l2m, .l2m-preview) #bg-canvas,
+:is(.theme-l2m, .l2m-preview) .scanlines,
+:is(.theme-l2m, .l2m-preview) .flicker,
+:is(.theme-l2m, .l2m-preview) .crt-overlay {
+  display: none !important;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui,
+:is(.theme-l2m, .l2m-preview) .site-main,
+:is(.theme-l2m, .l2m-preview) .site-footer {
+  font-family: var(--sans);
+}
+
+:is(.theme-l2m, .l2m-preview) .gui a:where(:not(.gui-btn, .gui-card, .gui-top, .gui-brand, .l2m-link, .gui-nav-links a, .gui-socials a)) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-nav-links a,
+:is(.theme-l2m, .l2m-preview) .gui-icon-btn,
+:is(.theme-l2m, .l2m-preview) .gui-btn,
+:is(.theme-l2m, .l2m-preview) .gui-kicker,
+:is(.theme-l2m, .l2m-preview) .gui-h2-idx,
+:is(.theme-l2m, .l2m-preview) .gui-hl-lbl,
+:is(.theme-l2m, .l2m-preview) .gui-entry-period,
+:is(.theme-l2m, .l2m-preview) .gui-entry-company,
+:is(.theme-l2m, .l2m-preview) .gui-card-tags span,
+:is(.theme-l2m, .l2m-preview) .gui-card-link,
+:is(.theme-l2m, .l2m-preview) .gui-badge,
+:is(.theme-l2m, .l2m-preview) .gui-gh-lbl,
+:is(.theme-l2m, .l2m-preview) .gui-gh-sub,
+:is(.theme-l2m, .l2m-preview) .gui-socials a,
+:is(.theme-l2m, .l2m-preview) .gui-brand,
+:is(.theme-l2m, .l2m-preview) .gui-title,
+:is(.theme-l2m, .l2m-preview) .gui-footer,
+:is(.theme-l2m, .l2m-preview) .gui-initials,
+:is(.theme-l2m, .l2m-preview) .gui-check,
+:is(.theme-l2m, .l2m-preview) .site-brand,
+:is(.theme-l2m, .l2m-preview) .site-links a,
+:is(.theme-l2m, .l2m-preview) .site-term,
+:is(.theme-l2m, .l2m-preview) .site-lang,
+:is(.theme-l2m, .l2m-preview) .page-kicker,
+:is(.theme-l2m, .l2m-preview) .pill {
+  font-family: var(--mono);
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-hl-lbl,
+:is(.theme-l2m, .l2m-preview) .gui-gh-lbl,
+:is(.theme-l2m, .l2m-preview) .gui-gh-sub,
+:is(.theme-l2m, .l2m-preview) .gui-kicker,
+:is(.theme-l2m, .l2m-preview) .page-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui h1,
+:is(.theme-l2m, .l2m-preview) .gui h2,
+:is(.theme-l2m, .l2m-preview) .gui h3 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-name {
+  background: none;
+  color: #0e0e0e;
+  animation: none;
+  filter: none;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+
+:is(.theme-l2m, .l2m-preview) .page-title {
+  font-family: var(--sans);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-nav,
+:is(.theme-l2m, .l2m-preview) .site-nav {
+  background: #f5f5f2;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: 2px solid #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui.scrolled .gui-nav,
+:is(.theme-l2m, .l2m-preview) .site-page.scrolled .site-nav {
+  background: #f5f5f2;
+  border-bottom-color: #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-progress span,
+:is(.theme-l2m, .l2m-preview) .site-progress span {
+  background: #0e0e0e;
+  box-shadow: none;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-nav-links a,
+:is(.theme-l2m, .l2m-preview) .site-links a,
+:is(.theme-l2m, .l2m-preview) .gui-icon-btn,
+:is(.theme-l2m, .l2m-preview) .site-term,
+:is(.theme-l2m, .l2m-preview) .site-lang,
+:is(.theme-l2m, .l2m-preview) .gui-kicker {
+  border-radius: 2px;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-nav-links a::after,
+:is(.theme-l2m, .l2m-preview) .site-links a[aria-current="page"]::after {
+  box-shadow: none;
+  border-radius: 0;
+  background: #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-nav-links a:hover,
+:is(.theme-l2m, .l2m-preview) .site-links a:hover {
+  background: #0e0e0e;
+  color: #ffffff !important;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-icon-btn,
+:is(.theme-l2m, .l2m-preview) .site-term,
+:is(.theme-l2m, .l2m-preview) .site-lang {
+  border-color: #0e0e0e;
+  color: #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-icon-btn:hover,
+:is(.theme-l2m, .l2m-preview) .site-term:hover,
+:is(.theme-l2m, .l2m-preview) .site-lang:hover {
+  background: #0e0e0e;
+  color: #ffffff;
+  border-color: #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-kicker {
+  border-color: #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-status-dot {
+  border-radius: 0;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-status-dot::before {
+  display: none;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-btn {
+  border: 1px solid #0e0e0e;
+  border-radius: 2px;
+  color: #0e0e0e !important;
+  background: #ffffff;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-btn:hover {
+  background: #0e0e0e;
+  color: #ffffff !important;
+  border-color: #0e0e0e;
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--l2m-blue);
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-btn-primary {
+  background: #0e0e0e;
+  color: #ffffff !important;
+  box-shadow: none;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-btn-primary:hover {
+  background: var(--l2m-code);
+  border-color: var(--l2m-code);
+  color: var(--l2m-blue) !important;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-socials a {
+  border-radius: 2px;
+  border-color: #0e0e0e;
+  color: #0e0e0e !important;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-socials a:hover {
+  background: #0e0e0e;
+  color: #ffffff !important;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-orbit {
+  display: none;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-avatar {
+  border: 2px solid #0e0e0e;
+  border-radius: 2px;
+  box-shadow: 6px 6px 0 var(--l2m-code), 6px 6px 0 1px var(--l2m-blue);
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-avatar,
+:is(.theme-l2m, .l2m-preview) .gui-figure img,
+:is(.theme-l2m, .l2m-preview) .gui-gallery-img img,
+:is(.theme-l2m, .l2m-preview) .prose img,
+:is(.theme-l2m, .l2m-preview) .photo-slot img {
+  filter: grayscale(1) contrast(1.05);
+  transition: filter 0.3s ease, transform 0.4s;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-avatar:hover,
+:is(.theme-l2m, .l2m-preview) .gui-figure img:hover,
+:is(.theme-l2m, .l2m-preview) .gui-gallery figure:hover img,
+:is(.theme-l2m, .l2m-preview) .prose img:hover,
+:is(.theme-l2m, .l2m-preview) .photo-slot img:hover {
+  filter: none;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-highlights {
+  border: 2px solid #0e0e0e;
+  border-radius: 2px;
+  box-shadow: 6px 6px 0 var(--l2m-code), 6px 6px 0 1px var(--l2m-blue);
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-hl-num,
+:is(.theme-l2m, .l2m-preview) .gui-gh-num {
+  text-shadow: none;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-h2::after {
+  height: 2px;
+  background: #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-h2-idx {
+  color: #5b636b;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-panel,
+:is(.theme-l2m, .l2m-preview) .gui-card,
+:is(.theme-l2m, .l2m-preview) .gui-testimonial,
+:is(.theme-l2m, .l2m-preview) .gui-certs li,
+:is(.theme-l2m, .l2m-preview) .gui-entry,
+:is(.theme-l2m, .l2m-preview) .gui-gh-grid > div,
+:is(.theme-l2m, .l2m-preview) .panel,
+:is(.theme-l2m, .l2m-preview) .gui-gallery-img {
+  border: 2px solid #0e0e0e;
+  border-radius: 2px;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-panel,
+:is(.theme-l2m, .l2m-preview) .gui-card,
+:is(.theme-l2m, .l2m-preview) .gui-testimonial,
+:is(.theme-l2m, .l2m-preview) .gui-gallery-img {
+  box-shadow: 4px 4px 0 var(--l2m-code);
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-entry:hover,
+:is(.theme-l2m, .l2m-preview) .gui-testimonial:hover {
+  border-color: #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-card::before {
+  display: none;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-card:hover {
+  border-color: #0e0e0e;
+  transform: translate(-3px, -3px);
+  box-shadow: 7px 7px 0 var(--l2m-code), 7px 7px 0 1px var(--l2m-blue);
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-gallery figure:hover .gui-gallery-img {
+  box-shadow: 7px 7px 0 var(--l2m-code), 7px 7px 0 1px var(--l2m-blue);
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-card-icon,
+:is(.theme-l2m, .l2m-preview) .gui-card-tags span,
+:is(.theme-l2m, .l2m-preview) .gui-badge,
+:is(.theme-l2m, .l2m-preview) .gui-check,
+:is(.theme-l2m, .l2m-preview) .gui-initials,
+:is(.theme-l2m, .l2m-preview) .pill {
+  border-radius: 2px;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-card-tags span,
+:is(.theme-l2m, .l2m-preview) .pill {
+  background: #ffffff;
+  border: 1px solid #0e0e0e;
+  color: #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-card-icon,
+:is(.theme-l2m, .l2m-preview) .gui-initials {
+  background: #ecece8;
+  border-color: #0e0e0e;
+  color: #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-badge {
+  border-color: #0e0e0e;
+  background: #ffffff;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-badge:hover {
+  background: #0e0e0e;
+  color: #ffffff;
+  transform: none;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-entry::before {
+  background: #ffffff;
+  border-color: #0e0e0e;
+  border-radius: 0;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-entry-current::before {
+  background: #0e0e0e;
+  box-shadow: 0 0 0 3px var(--l2m-blue);
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-timeline::before {
+  background: #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-entry:hover {
+  background: #ffffff;
+}
+
+:is(.theme-l2m, .l2m-preview) .gh-bar {
+  background: #d9dde0;
+  border-radius: 0;
+}
+
+:is(.theme-l2m, .l2m-preview) .gh-bar > span {
+  background: #0e0e0e;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-contact-card {
+  background: #ffffff;
+  border: 2px solid #0e0e0e;
+  border-radius: 2px;
+  box-shadow: 8px 8px 0 var(--l2m-code), 8px 8px 0 1px var(--l2m-blue);
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-footer {
+  border-top: 2px solid #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-top,
+:is(.theme-l2m, .l2m-preview) .site-top {
+  border-radius: 2px;
+  background: #0e0e0e;
+  box-shadow: 4px 4px 0 var(--l2m-blue);
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-top {
+  color: #ffffff !important;
+}
+
+:is(.theme-l2m, .l2m-preview) .site-top,
+:is(.theme-l2m, .l2m-preview) .site-footer .site-top,
+:is(.theme-l2m, .l2m-preview) .site-footer .site-top:hover {
+  color: #ffffff;
+}
+
+:is(.theme-l2m, .l2m-preview) .gui-top:hover,
+:is(.theme-l2m, .l2m-preview) .site-top:hover {
+  background: var(--l2m-code);
+}
+
+:is(.theme-l2m, .l2m-preview) .prose blockquote {
+  border-radius: 0;
+  border-left: 4px solid #0e0e0e;
+  background: #ffffff;
+}
+
+:is(.theme-l2m, .l2m-preview) .prose code {
+  border-radius: 2px;
+  border-color: #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .prose pre {
+  border: 2px solid #0e0e0e;
+  border-radius: 2px;
+  box-shadow: 4px 4px 0 var(--l2m-code);
+}
+
+:is(.theme-l2m, .l2m-preview) .prose img {
+  border: 2px solid #0e0e0e;
+  border-radius: 2px;
+}
+
+:is(.theme-l2m, .l2m-preview) .prose h2::before {
+  color: #5b636b;
+  opacity: 1;
+}
+
+:is(.theme-l2m, .l2m-preview) .site-footer {
+  border-top: 2px solid #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) [style*="--era"] {
+  --era: #0e0e0e !important;
+}
+
+:is(.theme-l2m, .l2m-preview) .terminal {
+  background: #f5f5f2;
+  backdrop-filter: none;
+  border: 2px solid #0e0e0e;
+  border-radius: 2px;
+  box-shadow: 8px 8px 0 var(--l2m-code), 8px 8px 0 1px var(--l2m-blue);
+}
+
+:is(.theme-l2m, .l2m-preview) .terminal.maximized {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+:is(.theme-l2m, .l2m-preview) .titlebar {
+  background: #ffffff;
+  border-bottom: 2px solid #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .titlebar-actions .tb-btn {
+  border-color: #0e0e0e;
+  border-radius: 2px;
+}
+
+:is(.theme-l2m, .l2m-preview) .titlebar-actions .tb-btn:hover {
+  background: #0e0e0e;
+  color: #ffffff;
+  box-shadow: none;
+}
+
+:is(.theme-l2m, .l2m-preview) .quickbar {
+  background: #ffffff;
+  border-top: 2px solid #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .chip {
+  border-color: #0e0e0e;
+  border-radius: 2px;
+}
+
+:is(.theme-l2m, .l2m-preview) .chip:hover {
+  background: #0e0e0e;
+  color: #ffffff;
+  box-shadow: none;
+}
+
+:is(.theme-l2m, .l2m-preview) .screen,
+:is(.theme-l2m, .l2m-preview) .line.error,
+:is(.theme-l2m, .l2m-preview) .quote,
+:is(.theme-l2m, .l2m-preview) .line.ascii,
+:is(.theme-l2m, .l2m-preview) .gh-num,
+:is(.theme-l2m, .l2m-preview) .achievement .ach-title,
+:is(.theme-l2m, .l2m-preview) .line a:hover,
+:is(.theme-l2m, .l2m-preview) .block a:hover {
+  text-shadow: none;
+}
+
+:is(.theme-l2m, .l2m-preview) .cursor {
+  box-shadow: none;
+}
+
+:is(.theme-l2m, .l2m-preview) .help-cmd:hover,
+:is(.theme-l2m, .l2m-preview) .badge:hover,
+:is(.theme-l2m, .l2m-preview) .inline-btn:hover {
+  box-shadow: none;
+}
+
+:is(.theme-l2m, .l2m-preview) .inline-btn {
+  border-radius: 2px;
+}
+
+:is(.theme-l2m, .l2m-preview) .gh-stat,
+:is(.theme-l2m, .l2m-preview) .badge {
+  border-radius: 2px;
+  border-color: #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .achievement {
+  background: #ffffff;
+  border: 2px solid #0e0e0e;
+  border-radius: 2px;
+  box-shadow: 4px 4px 0 var(--warn);
+}
+
+:is(.theme-l2m, .l2m-preview) .entry {
+  border-left-color: #0e0e0e;
+}
+
+:is(.theme-l2m, .l2m-preview) .lb-frame {
+  background: #f5f5f2;
+  border: 2px solid #0e0e0e;
+  border-radius: 2px;
+  box-shadow: 8px 8px 0 var(--l2m-code);
+}
+
+:is(.theme-l2m, .l2m-preview) .lb-img {
+  border-color: #0e0e0e;
+  border-radius: 2px;
+}
+
+:is(.theme-l2m, .l2m-preview) .lb-nav {
+  background: #ffffff;
+  border-color: #0e0e0e;
+  border-radius: 2px;
+}
+
+:is(.theme-l2m, .l2m-preview) .lb-close {
+  border-color: #0e0e0e;
+  box-shadow: none;
+}
+
+
+.theme-l2m .e404.e404 { background: #ffffff; border: 2px solid #0e0e0e; border-radius: 2px; box-shadow: 8px 8px 0 #14171a; }
+.theme-l2m .e404-bar.e404-bar { background: #ffffff; border-bottom: 2px solid #0e0e0e; }
+.theme-l2m .e404-body.e404-body,
+.theme-l2m .e404-code.e404-code { text-shadow: none; }
+.theme-l2m .e404-home.e404-home { border-color: #0e0e0e; border-radius: 2px; box-shadow: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  :is(.theme-l2m, .l2m-preview) *,
+  :is(.theme-l2m, .l2m-preview) *::before,
+  :is(.theme-l2m, .l2m-preview) *::after { transition: none !important; }
+  :is(.theme-l2m, .l2m-preview) .gui-btn:hover,
+  :is(.theme-l2m, .l2m-preview) .gui-card:hover { transform: none; }
+}

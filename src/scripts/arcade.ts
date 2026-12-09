@@ -12,6 +12,7 @@
 // Todo en canvas 2D, sin dependencias. Las vidas se recargan en cada nivel; el puntaje se acumula.
 
 import { clamp, rand, TAU, type Beep, type Engine, type GameFactory, type GameMeta, type Scene } from "./arcade/engine";
+import { themeSource } from "./theme";
 import * as snakeGame from "./arcade/games/snake";
 import * as catastroGame from "./arcade/games/catastro";
 import * as breakoutGame from "./arcade/games/breakout";
@@ -61,7 +62,7 @@ export function startArcade(o: ArcadeOpts): void {
   cvs.focus({ preventScroll: true });
   const ctx = cvs.getContext("2d")!;
 
-  const css = getComputedStyle(document.body);
+  const css = getComputedStyle(themeSource());
   const v = (name: string, fb: string) => css.getPropertyValue(name).trim() || fb;
   const C = {
     fg: v("--fg", "#4dd2ff"), dim: v("--fg-dim", "#3f96c2"), br: v("--fg-bright", "#b3ecff"),

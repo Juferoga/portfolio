@@ -107,9 +107,31 @@
   .l2m-brand { font-size: 21px; }
 }
 
+.l2m { cursor: pointer; }
+
+.l2m-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 6px 12px; }
+.l2m-skin-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 24px;
+  padding: 2px 8px;
+  font: 500 11.5px/1.4 var(--mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--l2m-ink);
+  background: transparent;
+  border: 1px solid var(--l2m-ink);
+  border-radius: 2px;
+  cursor: pointer;
+  text-shadow: none;
+}
+.l2m-skin-btn:hover { background: var(--l2m-ink); color: #fff; }
+.l2m-skin-btn[aria-pressed="true"] { background: var(--l2m-ink); color: #fff; }
+.l2m-skin-btn[aria-pressed="true"]:hover { background: var(--l2m-code); color: var(--l2m-accent); }
+.l2m-skin-btn:focus-visible { outline: 2px solid var(--l2m-accent); outline-offset: 2px; }
+
 @media (hover: hover) {
-  html { transition: filter 0.6s ease; }
-  html:has(.l2m:hover) { filter: grayscale(1) contrast(1.15); }
   .l2m { transition: transform 0.25s ease, box-shadow 0.25s ease; }
   .l2m:hover { transform: translate(-3px, -3px); box-shadow: 11px 11px 0 var(--l2m-code), 11px 11px 0 1px var(--l2m-accent); }
   .l2m:hover .l2m-eyebrow { font-size: 0; }
@@ -118,6 +140,6 @@
 }
 
 @media (hover: hover) and (prefers-reduced-motion: reduce) {
-  html, .l2m { transition: none; }
+  .l2m { transition: none; }
   .l2m:hover { transform: none; }
 }

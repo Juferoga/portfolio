@@ -5,11 +5,15 @@
 @import "@fontsource/jetbrains-mono/500.css";
 @import "@fontsource/jetbrains-mono/700.css";
 @import "@fontsource/jetbrains-mono/800.css";
+@import "@fontsource/ibm-plex-sans/latin-400.css";
+@import "@fontsource/ibm-plex-sans/latin-500.css";
+@import "@fontsource/ibm-plex-sans/latin-600.css";
 
 /* Estilos por vista: la terminal y la versión visual (GUI) */
 @import "./terminal.css";
 @import "./gui.css";
 @import "./l2m.css";
+@import "./l2m-skin.css";
 
 :root {
 

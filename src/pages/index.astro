@@ -136,6 +136,9 @@ const jsonLd = {
     </noscript>
   </head>
   <body>
+    <script is:inline>
+      try { if (localStorage.getItem("tema-v2") === "theme-l2m") document.body.classList.add("theme-l2m"); } catch (e) {}
+    </script>
     <script is:inline id="gh-stats-build" type="application/json" set:html={JSON.stringify(ghStats).replace(/</g, "\\u003c")}></script>
     <script is:inline id="blog-posts-build" type="application/json" set:html={JSON.stringify(blogPosts).replace(/</g, "\\u003c")}></script>
     <Terminal />
