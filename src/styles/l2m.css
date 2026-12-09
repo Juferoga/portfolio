@@ -106,3 +106,18 @@
   .l2m { padding: 16px; box-shadow: 6px 6px 0 var(--l2m-code), 6px 6px 0 1px var(--l2m-accent); }
   .l2m-brand { font-size: 21px; }
 }
+
+@media (hover: hover) {
+  html { transition: filter 0.6s ease; }
+  html:has(.l2m:hover) { filter: grayscale(1) contrast(1.15); }
+  .l2m { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+  .l2m:hover { transform: translate(-3px, -3px); box-shadow: 11px 11px 0 var(--l2m-code), 11px 11px 0 1px var(--l2m-accent); }
+  .l2m:hover .l2m-eyebrow { font-size: 0; }
+  .l2m:hover .l2m-eyebrow::after { content: "MODO LEGADO · COBOL 1959 · DELPHI 1995"; font-size: 12px; }
+  .l2m[lang="en"]:hover .l2m-eyebrow::after { content: "LEGACY MODE · COBOL 1959 · DELPHI 1995"; }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: reduce) {
+  html, .l2m { transition: none; }
+  .l2m:hover { transform: none; }
+}
