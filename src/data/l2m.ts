@@ -12,14 +12,14 @@ export const L2M = {
   copy: {
     es: {
       eyebrow: "Kata técnica · GPL-2.0+",
-      desc: "Migrador de código legado: lleva COBOL a lenguajes modernos y deja rastro de cada línea migrada.",
+      desc: "Migrador de código legado: lleva COBOL y Delphi a Java, Node.js, Python, Go y Rust y deja rastro de cada línea migrada.",
       infra: "API en Java/Quarkus, motor en Rust y front en Angular. Desplegado en GCP con imágenes firmadas, CD y observabilidad en Grafana.",
       open: "Abrir la app", docs: "Documentación", repo: "Código", video: "Video · 6 min",
       newTab: "(abre en una nueva ventana)",
     },
     en: {
       eyebrow: "Technical kata · GPL-2.0+",
-      desc: "Legacy code migrator: turns COBOL into modern languages and traces every migrated line.",
+      desc: "Legacy code migrator: turns COBOL and Delphi into Java, Node.js, Python, Go and Rust and traces every migrated line.",
       infra: "Java/Quarkus API, Rust engine and Angular front end. Deployed on GCP with signed images, CD and Grafana observability.",
       open: "Open the app", docs: "Docs", repo: "Source", video: "Video · 6 min",
       newTab: "(opens in a new window)",
